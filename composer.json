@@ -1,12 +1,15 @@
 {
-    "name": "tochka-developers/work-calendar",
-    "description": "Russian Federation production calendar extension for Carbon",
+    "name": "evgenidev/work-calendar",
+    "description": "Fork of tochka-developers/work-calendar with Carbon 3 support",
     "type": "package",
     "license": "MIT",
     "authors": [
         {
             "name": "Ivanov Sergey",
             "email": "ivanov@tochka.com"
+        },
+        {
+            "name": "Miroshnichenko Evgeni"
         }
     ],
     "autoload": {
