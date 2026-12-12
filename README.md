@@ -1,11 +1,13 @@
 # Work Calendar
 ---
+## Форк
+[https://github.com/tochka-developers/work-calendar](https://github.com/tochka-developers/work-calendar) 
 ## Описание
 Класс-хелпер позволяет удобно работать с производственным календарем. По-умолчанию, настроен производственный календарь РФ без учета региональных праздников. Расширяет функционал Carbon\Carbon.
 ## Установка
 С использованием composer:
 ```sh
-$ composer require tochka-developers/work-calendar
+$ composer require evgenidev/work-calendar
 ```
 ## Использование
 Методы для удобной работы с производственным календарем:

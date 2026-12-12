@@ -24,7 +24,7 @@ class WorkCalendar extends Carbon
     {
         static::$maskProvider = $provider;
     }
-    
+
     /**
      * @param int $year Год в формате ГГГГ
      *
@@ -98,8 +98,8 @@ class WorkCalendar extends Carbon
     public function isWorkday(): bool
     {
         $mask = self::getYearMask($this->year);
-    
-        return (boolean)$mask[$this->dayOfYear-1];
+
+        return (bool) $mask[$this->dayOfYear-1];
     }
 
     /**
